@@ -8,13 +8,6 @@
 <p align="center">
   <a href="https://www.python.org/downloads/release/python-3131/"><img src="https://img.shields.io/badge/Python-3.13-BFD7EA?style=flat-square" /></a>
   <a href="https://ubuntu.com/"><img src="https://img.shields.io/badge/WSL-Ubuntu-F7D6BF?style=flat-square" /></a>
-</p>
-<p align="center">
-  <a href="https://ollama.com/"><img src="https://img.shields.io/badge/Ollama-runtime-D6C7E8?style=flat-square" /></a>
-  <a href="https://ollama.com/library/embeddinggemma"><img src="https://img.shields.io/badge/embeddinggemma-embed%20model-F5E6A8?style=flat-square" /></a>
-  <a href="https://ollama.com/library/qwen2.5"><img src="https://img.shields.io/badge/qwen2.5:0.5b-planner%20model-C9D8FF?style=flat-square" /></a>
-</p>
-<p align="center">
   <a href="https://github.com/kioxia-jp/aisaq-diskann"><img src="https://img.shields.io/badge/KIOXIA-AiSAQ%20DiskANN-BFD7EA?style=flat-square" /></a>
   <a href="https://github.com/ARPAHLS/lc0_vic"><img src="https://img.shields.io/badge/ARPA-LC--0%20VIC-F3C8D9?style=flat-square" /></a>
 </p>
@@ -89,6 +82,12 @@ export VIC_PRIVACY_MODE="cloud_reasoning_ok"
 ```
 
 ### Ollama
+
+<p align="left">
+  <a href="https://ollama.com/"><img src="https://img.shields.io/badge/Ollama-runtime-D6C7E8?style=flat-square" /></a>
+  <a href="https://ollama.com/library/embeddinggemma"><img src="https://img.shields.io/badge/embeddinggemma-embed%20model-F5E6A8?style=flat-square" /></a>
+  <a href="https://ollama.com/library/qwen2.5"><img src="https://img.shields.io/badge/qwen2.5:0.5b-planner%20model-C9D8FF?style=flat-square" /></a>
+</p>
 
 - `VIC_OLLAMA_MODEL` is the **planner model** used by the Librarian step to translate natural-language requests into retrieval intent (filters, semantic focus, tier strategy).
 - `VIC_OLLAMA_EMBED_MODEL` is the **embedding model** used to convert text into vectors for L1 ANN search.
@@ -193,9 +192,8 @@ python3 scripts/sanitize_audits.py --input-dir audits --output-dir audits/saniti
 
 ---
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ARPAHLS/skillware/main/assets/arpalogo.png" alt="ARPA logo" width="220" />
-</p>
-<p align="center">
-  Built and maintained by ARPA Hellenic Logical Systems.
-</p>
+<div align="center">
+    <img src="https://raw.githubusercontent.com/ARPAHLS/skillware/main/assets/arpalogo.png" alt="ARPA Logo" width="50px" />
+    <br/>
+    Built & Maintained by ARPA Hellenic Logical Systems & the Community
+</div>
